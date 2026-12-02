@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boutique indépendante de bracelets WHOOP en Suisse.">
+  <title>WHOOP STORE — Bracelets</title>
+  <style>
+    :root{--bg:#080808;--panel:#141414;--muted:#a6a6a6;--line:#292929;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#080808ed;backdrop-filter:blur(12px);z-index:5}
+    .brand{font-size:21px;font-weight:900;letter-spacing:2px}.brand span{color:#aaa}
+    nav{display:flex;gap:25px;color:#ccc;font-size:13px}
+    .cart{border:1px solid #555;padding:10px 14px;border-radius:30px;font-size:13px}
+    .hero{padding:85px 7% 65px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;max-width:1300px;margin:auto}
+    .eyebrow{font-size:11px;letter-spacing:3px;color:#aaa;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-3px;margin:20px 0}
+    .hero p{color:#aaa;line-height:1.7;max-width:440px}
+    .button{display:inline-block;background:#fff;color:#090909;padding:15px 23px;border-radius:4px;font-weight:800;font-size:12px;letter-spacing:1px;margin-top:18px}
+    .hero-art{min-height:350px;border-radius:10px;background:radial-gradient(ellipse at 50% 48%,#333 0,#171717 42%,#101010 72%);display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .hero-art img{width:82%;max-height:390px;object-fit:contain;filter:drop-shadow(0 25px 30px #000)}
+    .section{padding:55px 7%;max-width:1300px;margin:auto}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}
+    h2{font-size:30px;margin:8px 0}.muted{color:var(--muted);font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid #242424;border-radius:8px;overflow:hidden}
+    .photo{height:260px;background:#1c1c1c;display:flex;align-items:center;justify-content:center}
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .placeholder{font-size:12px;color:#aaa;text-align:center;padding:20px}
+    .details{padding:19px}.details h3{margin:0 0 8px;font-size:17px}.details p{color:#aaa;font-size:13px;line-height:1.5;min-height:38px}
+    .price-row{display:flex;justify-content:space-between;align-items:center;margin-top:17px}
+    .price{font-weight:800;font-size:19px}
+    .add{background:#fff;color:#000;border:0;padding:11px 14px;border-radius:4px;font-weight:bold;cursor:pointer}
+    .about{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e0e0e}
+    .about-inner{max-width:1300px;margin:auto;padding:55px 7%;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+    .about p{color:#aaa;line-height:1.8}
+    .checkout{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:8px;max-width:650px}
+    .cartline{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);color:#ddd;font-size:14px}
+    label{display:block;font-size:12px;color:#bbb;margin:15px 0 7px}
+    input,textarea{width:100%;padding:13px;background:#090909;border:1px solid #3a3a3a;border-radius:4px;color:#fff;font:inherit}
+    textarea{min-height:85px;resize:vertical}
+    .full{width:100%;margin-top:18px;border:0;cursor:pointer}
+    footer{padding:35px 7%;border-top:1px solid var(--line);color:#777;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:750px){header{padding:0 5%}nav{display:none}.hero{grid-template-columns:1fr;padding:55px 6% 35px}.hero-art{min-height:250px}.section{padding:40px 6%}.grid{grid-template-columns:1fr}.photo{height:240px}.about-inner{grid-template-columns:1fr;padding:40px 6%}.section-head{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#">WHOOP <span>STORE.</span></a>
+  <nav><a href="#shop">Boutique</a><a href="#about">À propos</a><a href="#commande">Commande</a></nav>
+  <a class="cart" href="#commande">Panier (<span id="cart-count">0</span>)</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Accessoires • Suisse</div>
+      <h1>Le style<br>dans le détail.</h1>
+      <p>Découvre une sélection de bracelets au style sobre et sportif. Une boutique indépendante, simple et efficace.</p>
+      <a class="button" href="#shop">DÉCOUVRIR LA BOUTIQUE</a>
+    </div>
+    <div class="hero-art">
+      <!-- Remplace l'image ci-dessous par le chemin de ta propre photo -->
+      <img src="https://placehold.co/700x500/202020/ffffff?text=PHOTO+DU+BRACELET" alt="Bracelet noir — photo à remplacer">
+    </div>
+  </section>
+
+  <section class="section" id="shop">
+    <div class="section-head">
+      <div><div class="eyebrow">La sélection</div><h2>Nos bracelets</h2></div>
+      <div class="muted">Prix affichés en CHF</div>
+    </div>
+    <div class="grid" id="products">
+      <article class="card">
+        <div class="photo"><img src="https://placehold.co/600x500/202020/ffffff?text=WHOOP+NOIR" alt="Bracelet noir avec écriture blanche"></div>
+        <div class="details">
+          <h3>Bracelet WHOOP — Noir</h3>
+          <p>Noir avec écriture blanche. Style discret et sportif.</p>
+          <div class="price-row"><span class="price">30 CHF</span><button class="add" onclick="addToCart('Bracelet WHOOP — Noir',30)">AJOUTER</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="photo"><div class="placeholder">AJOUTE ICI LA PHOTO DE TON 2e MODÈLE</div></div>
+        <div class="details">
+          <h3>Ton prochain modèle</h3><p>Remplace ce texte par la description de ton produit.</p>
+          <div class="price-row"><span class="price">— CHF</span><button class="add" onclick="alert('Ajoute d’abord ton produit dans le code.')">BIENTÔT</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="photo"><div class="placeholder">AJOUTE ICI LA PHOTO DE TON 3e MODÈLE</div></div>
+        <div class="details">
+          <h3>Ton prochain modèle</h3><p>Ajoute ici un autre bracelet ou accessoire.</p>
+          <div class="price-row"><span class="price">— CHF</span><button class="add" onclick="alert('Ajoute d’abord ton produit dans le code.')">BIENTÔT</button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about"><div class="about-inner">
+    <div><div class="eyebrow">Notre boutique</div><h2>Simple. Sportif. Authentique.</h2></div>
+    <p>WHOOP STORE est une boutique indépendante. Les marques et noms de produits appartiennent à leurs propriétaires respectifs. Cette boutique n'est pas affiliée à WHOOP.</p>
+  </div></section>
+
+  <section class="section" id="commande">
+    <div class="eyebrow">Finaliser</div><h2>Ton panier</h2>
+    <div class="checkout">
+      <div id="cart-items"><p class="muted">Ton panier est vide pour le moment.</p></div>
+      <div class="cartline"><strong>Total</strong><strong id="total">0 CHF</strong></div>
+      <form id="order-form">
+        <label for="customer">Nom</label><input id="customer" required placeholder="Ton nom">
+        <label for="email">E-mail ou téléphone</label><input id="email" required placeholder="Pour te recontacter">
+        <label for="address">Adresse / mode de remise (facultatif)</label><input id="address" placeholder="À convenir avec le vendeur">
+        <label for="message">Message (facultatif)</label><textarea id="message" placeholder="Une question ou une précision ?"></textarea>
+        <button class="button full" type="submit">ENVOYER UNE DEMANDE DE COMMANDE</button>
+      </form>
+      <p class="muted">Aucun paiement n'est effectué sur ce site. La commande est une demande à confirmer avec le vendeur.</p>
+    </div>
+  </section>
+</main>
+
+<footer><span>© 2026 WHOOP STORE — Boutique indépendante</span><span>Contact : ajoute ton e-mail ici</span></footer>
+
+<script>
+  const cart = [];
+  function addToCart(name, price) {
+    cart.push({name, price});
+    renderCart();
+  }
+  function renderCart() {
+    document.getElementById('cart-count').textContent = cart.length;
+    const area = document.getElementById('cart-items');
+    area.innerHTML = '';
+    if (!cart.length) area.innerHTML = '<p class="muted">Ton panier est vide pour le moment.</p>';
+    cart.forEach((item, i) => {
+      const row = document.createElement('div');
+      row.className = 'cartline';
+      row.innerHTML = `<span>${item.name}</span><span>${item.price} CHF <button aria-label="Retirer" onclick="removeItem(${i})" style="background:none;color:#aaa;border:0;cursor:pointer">✕</button></span>`;
+      area.appendChild(row);
+    });
+    document.getElementById('total').textContent = cart.reduce((s,p)=>s+p.price,0) + ' CHF';
+  }
+  function removeItem(i) { cart.splice(i,1); renderCart(); }
+  document.getElementById('order-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (!cart.length) { alert('Ajoute un article au panier avant de continuer.'); return; }
+    const summary = cart.map(p => `${p.name} — ${p.price} CHF`).join('\n');
+    const total = cart.reduce((s,p)=>s+p.price,0);
+    const body = `Bonjour,\n\nJe souhaite commander :\n${summary}\n\nTotal : ${total} CHF\nNom : ${document.getElementById('customer').value}\nContact : ${document.getElementById('email').value}\nAdresse / remise : ${document.getElementById('address').value}\nMessage : ${document.getElementById('message').value}\n\nMerci !`;
+    // Remplace cette adresse par ton adresse e-mail avant publication.
+    window.location.href = 'mailto:tonadresse@email.com?subject=Demande%20de%20commande%20WHOOP%20STORE&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>

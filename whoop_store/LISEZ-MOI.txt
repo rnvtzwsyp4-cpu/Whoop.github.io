@@ -1,0 +1,9 @@
+WHOOP STORE — guide de modification
+
+1. Ouvre index.html dans un éditeur de code ou importe le dossier dans Replit.
+2. Pour changer le prix : cherche `30 CHF` et `addToCart('Bracelet WHOOP — Noir',30)` dans index.html. Modifie les deux valeurs.
+3. Pour changer les photos : remplace les liens `https://placehold.co/...` par le chemin de tes photos, par exemple `images/mon-bracelet.jpg`. Place les photos dans un dossier `images`.
+4. Pour recevoir les demandes : remplace `tonadresse@email.com` dans le script par ton adresse e-mail.
+5. Modifie les textes directement dans index.html.
+
+Important : le site est une maquette fonctionnelle avec panier et demande de commande par e-mail. Il ne traite pas de paiements et n'enregistre pas les commandes dans une base de données. Avant publication, remplace les photos, l'adresse e-mail et vérifie les informations produit. WHOOP STORE est présenté comme boutique indépendante, non affiliée à WHOOP.
